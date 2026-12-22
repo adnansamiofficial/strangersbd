@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moderation · StrangersBD</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/img/favicon.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/admin.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-width masthead">
+      <a class="brand" href="/" aria-label="StrangersBD home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+        <span>strangers<span class="brand-accent">bd</span><span class="brand-period">.</span></span>
+      </a>
+    </div>
+  </header>
+  <main class="site-width admin-main">
+    <h1>Moderation</h1>
+    <form id="moderator-login" class="panel admin-form" method="post">
+      <label for="moderator-password">Moderator password</label>
+      <input id="moderator-password" type="password" autocomplete="current-password" required>
+      <button class="button button-ink" type="submit">Sign in</button>
+    </form>
+    <p id="admin-status" class="admin-status" role="status"></p>
+    <div id="moderation" hidden>
+      <div class="admin-metrics">
+        <span id="admin-online"></span>
+        <span id="admin-total"></span>
+        <button id="refresh-admin" class="text-button" type="button">Refresh</button>
+        <button id="sign-out" class="text-button" type="button">Sign out</button>
+      </div>
+      <div class="admin-dashboard">
+        <section class="panel admin-panel" aria-labelledby="appeals-heading">
+          <h2 id="appeals-heading">Open appeals</h2>
+          <div id="admin-appeals"></div>
+        </section>
+        <section class="panel admin-panel" aria-labelledby="restrictions-heading">
+          <h2 id="restrictions-heading">Restricted guests</h2>
+          <div id="admin-bans"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
